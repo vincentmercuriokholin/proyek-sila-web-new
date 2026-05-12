@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+    background-color: #fdefff;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+header {
+    color: #3874ff;
+    padding: 20px 0;
+    text-align: center;
+}
+.container {
+    width: 100%;
+    max-width: 1600px;
+}
+h1 {
+    text-align: center;
+}
+h2 {
+    color: #721214;
+}
+p {
+    font-family: Arial;
+}
+
+.hero {
+    background-color: white;
+    padding: 19.7px 20px;
+}
+.hero-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.profile-pic {
+    max-width: 200px;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 2px;
+}
+.hero-text h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+    color: #000000;
+}
+.hero-text p {
+    color: #555;
+    line-height: 1.8;
+    font-size: 20px;
+}
+.steps-grid {
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+}
+.card {
+    width: 1200px;
+    background-color: #ffffff;
+    padding: 30px;
+    padding-left: 50px;
+    margin-left: 50px;
+    margin-right: 40px;
+    margin-top: 64px;
+    margin-bottom: 12px;
+    border: 2px solid #ffeffe;
+    border-radius: 5px;
+}
+
+#kontak {
+    padding: 50px 20px;
+    text-align: center;
+}
+#kontak h2 {
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    position: relative;
+}
+.contact-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+ul {
+    padding-left: 24px;
+}
+a:hover{
+    color: #1a68c2;
+    text-decoration: underline;
+}
+footer {
+    background-color: #0046a0;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    font-size: 13px;
+  }
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: space-between;
+    gap: 10px;
+}

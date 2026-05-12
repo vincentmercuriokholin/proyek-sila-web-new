@@ -1,0 +1,321 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  background-color: #f1f8ff;
+  color: #2c3e50;
+  line-height: 1.6;
+}
+html {
+  scroll-behavior: smooth; /* Ini yang membuat efek animasinya meluncur halus */
+  scroll-padding-top: 70px; /* Ini agar kontennya tidak tertutup oleh navbar kamu yang sticky */
+}
+/* ================= CONTAINER ================= */
+
+.container {
+  width: 95%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+/* NAVBAR */
+.navbar {
+  background-color: #0f2747;
+  padding: 12px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.navbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+.logo {
+  color: white;
+  text-decoration: none;
+  font-size: 30px;
+  /* untuk tulisan Portofolio saya */
+  font-weight: 700;
+}
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 35px;
+}
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+  padding-bottom: 5px;
+}
+.nav-menu a:hover,
+.nav-menu .active {
+  color: #1abc9c;
+  border-bottom: 2px solid #1abc9c;
+}
+/* HERO */
+.hero {
+  background-color: white;
+  padding: 19.7px 20px;
+}
+.hero-content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+/* pengaturan gambar profil */
+.profile-pic {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  /* biar bulat */
+}
+.hero-text h2 {
+  font-size: 38px;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+.hero-text p {
+  color: #555;
+  line-height: 1.8;
+  font-size: 20px;
+}
+/* ================= SECTION PROJECT SAYA ================= */
+.section {
+  padding: 0px 20px;
+}
+.section h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #2c3e50;
+  position: relative;
+}
+.section h2::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  background-color: #1abc9c;
+  display: block;
+  margin: 10px auto;
+  border-radius: 20px;
+}
+/* ================= bawah PROJECT saya ================= */
+.steps-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  width: 100%;
+}
+.step {
+  background-color: white;
+  width: 100%;
+  /* padding: 25px 20px; */
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: 0.5s ease;
+  /* biar lebih smooth naik naiknya */
+}
+.step:hover {
+  transform: translateY(-10px);
+  /* biar ada kek naik naik */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  /* biar ada bayangan */
+}
+.step-img-1,
+.step-img-2,
+.step-img-3 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+.step h3 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+  font-size: 20px;
+}
+.step p {
+  color: #666;
+  font-size: 15px;
+}
+.step-img-1 {
+  width: 60px;
+  height: 60px;
+  background-color: #1abc9c;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  margin: 0 auto 20px;
+}
+.step-img-2 {
+  width: 60px;
+  height: 60px;
+  background-color: #86dee8;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  margin: 0 auto 20px;
+}
+.step-img-3 {
+  width: 60px;
+  height: 60px;
+  background-color: #da9eda;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  margin: 0 auto 20px;
+}
+/* ================= KONTAK ================= */
+#kontak {
+  background-color: #f1f8ff;
+  padding: 0px 20px;
+  text-align: center;
+}
+#kontak h2 {
+  font-size: 28px;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  position: relative;
+}
+#kontak h2::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  background-color: #1abc9c;
+  display: block;
+  margin: 10px auto;
+  border-radius: 20px;
+}
+.contact-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+.contact-list p {
+  font-weight: 600;
+}
+.contact-list a {
+  text-decoration: none;
+  color: #3498db;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.contact-list a:hover {
+  color: #1abc9c;
+}
+/* ================= FOOTER ================= */
+
+footer {
+  background-color: #0f2747;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+}
+/* Hamburger */
+.nav-toggle {
+  display: none;
+}
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 4px;
+}
+.hamburger span {
+  display: block;
+  width: 24px;
+  height: 3px;
+  background-color: #f1f5f9;
+  border-radius: 2px;
+}
+/* ================= RESPONSIVE ================= */
+/* Tablet & Mobile (Layar di bawah 768px) */
+@media (max-width: 768px) {
+  /* Menu Hamburger */
+  .hamburger {
+    display: flex;
+  }
+  nav {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 15px;
+    background-color: #0f2747;
+    width: 200px;
+    display: none;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    z-index: 999;
+  }
+  .nav-menu {
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+  }
+  .nav-toggle:checked ~ nav {
+    display: block;
+  }
+  /* Bagian Profil (Hero) */
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-text h2 {
+    font-size: 28px; /* Disesuaikan agar pas di HP */
+  }
+  .section h2,
+  #kontak h2 {
+    font-size: 26px;
+  }
+  /* Bagian Project (Grid) */
+  .steps-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Memaksa project jadi 1 kolom penuh ke bawah */
+    gap: 25px;
+  }
+  .step {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto; /* Memastikan posisi project ada di tengah layar */
+  }
+}
+/* Small Mobile (Layar HP yang sangat kecil di bawah 480px) */
+@media (max-width: 480px) {
+  .hero-text h2 {
+    font-size: 22px; /* Mengecilkan ukuran judul profil lagi */
+  }
+  .hero-text p {
+    font-size: 13px; /* Mengecilkan teks deskripsi */
+  }
+  .profile-pic {
+    width: 90px; /* Foto profil sedikit diperkecil agar tidak menutupi layar */
+    height: 90px;
+  }
+  .step h3 {
+    font-size: 18px; /* Judul project di dalam kotak diperkecil */
+  }
+  .contact-list {
+    flex-direction: column; /* Membuat link kontak turun ke bawah semua (opsional) */
+    gap: 15px;
+  }
+}

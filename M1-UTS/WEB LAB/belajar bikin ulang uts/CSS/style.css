@@ -1,0 +1,295 @@
+css
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+    background-color: #f1f8ff;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+/* ================= CONTAINER ================= */
+
+.container {
+  width: 95%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px
+}
+
+/* ================= NAVBAR pake flex ================= */
+
+.navbar {
+  background-color: #0f2747;
+  padding: 12px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.navbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+.logo {
+  color: white;
+  text-decoration: none;
+  font-size: 30px; 
+  /* untuk tulisan Portofolio saya */
+  font-weight: 700;
+}
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 35px;
+}
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+  padding-bottom: 5px;
+}
+.nav-menu a:hover,
+.nav-menu .active {
+  color: #1abc9c;
+  border-bottom: 2px solid #1abc9c;
+}
+/* ================= HAMBURGER ================= */
+.nav-toggle {
+  display: none;
+}
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: white;
+  border-radius: 10px;
+}
+/* ================= HERO ================= */
+.hero {
+  background-color: white;
+  padding: 19.7px 20px;
+}
+.hero-content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+/* pengaturan gambar profil */
+.profile-pic {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  /* biar bulat */
+}
+.hero-text h2 {
+  font-size: 38px;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+.hero-text p {
+  color: #555;
+  line-height: 1.8;
+  font-size: 20px;
+}
+/* ================= SECTION ================= */
+.section {
+  padding: 0px 20px;
+}
+.section h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #2c3e50;
+  position: relative;
+}
+.section h2::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  background-color: #1abc9c;
+  display: block;
+  margin: 10px auto;
+  border-radius: 20px;
+}
+/* ================= bawah PROJECT saya ================= */
+.steps-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  width: 100%;
+}
+.step {
+  background-color: white;
+  width: 100%;
+  /* padding: 25px 20px; */
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: 0.5s ease;
+  /* biar lebih smooth naik naiknya */
+}
+.step:hover {
+  transform: translateY(-10px);
+  /* biar ada kek naik naik */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  /* biar ada bayangan */
+}
+.step-img-1,
+.step-img-2,
+.step-img-3 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+.step h3 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+  font-size: 20px;
+}
+.step p {
+  color: #666;
+  font-size: 15px;
+}
+.step-img-1{
+    width: 60px;
+    height: 60px;
+    background-color: #1abc9c;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    margin: 0 auto 20px;
+}
+.step-img-2{
+    width: 60px;
+    height: 60px;
+    background-color: #86dee8;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    margin: 0 auto 20px;
+}
+.step-img-3{
+    width: 60px;
+    height: 60px;
+    background-color: #da9eda;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    margin: 0 auto 20px;
+}
+
+/* ================= KONTAK ================= */
+#kontak {
+  background-color: #f1f8ff;
+  padding: 0px 20px;
+  text-align: center;
+}
+#kontak h2 {
+  font-size: 28px;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  position: relative;
+}
+#kontak h2::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  background-color: #1abc9c;
+  display: block;
+  margin: 10px auto;
+  border-radius: 20px;
+}
+.contact-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+.contact-list p {
+  font-weight: 600;
+}
+.contact-list a {
+  text-decoration: none;
+  color: #3498db;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.contact-list a:hover {
+  color: #1abc9c;
+}
+/* ================= FOOTER ================= */
+
+footer {
+  background-color: #0f2747;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+}
+
+/* TAMPILAN HP */
+/* ================= TAMPILAN MOBILE (FIXED) ================= */
+@media (max-width: 768px) {
+  /* Munculkan tombol hamburger */
+  .hamburger {
+    display: flex;
+  }
+
+  /* Menu navigasi disembunyikan secara default, muncul kalau checkbox di-check */
+  nav {
+    position: absolute;
+    top: 100%; /* Pas di bawah navbar */
+    right: 0;
+    width: 100%;
+    background-color: #0f2747;
+    display: none; /* INI YANG BIKIN HILANG JIKA TIDAK ADA INPUT:CHECKED */
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+    text-align: center;
+  }
+
+  /* Logika menampilkan navbar saat diklik */
+  .nav-toggle:checked ~ nav {
+    display: block;
+  }
+
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .steps-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .step {
+    max-width: 100%;
+  }
+}
